@@ -10,7 +10,7 @@ depends=('glibc' 'gcc-libs' 'fontconfig')
 provides=('diting')
 conflicts=('diting')
 source=("https://github.com/yinnho/diting/releases/download/v${pkgver}/diting-${pkgver}-x86_64-unknown-linux-gnu.tar.gz")
-sha256sums=('0c76f93a2c247846e86310acc96f8df2572bef951f68b9e39fc46a248ff6e1700')
+sha256sums=('e627e5cc39fc15b93b78cc992ec42b1ba7701b9c48bb94ef0ea4d838da80e397')
 
 package() {
   cd "${srcdir}/diting-${pkgver}-x86_64-unknown-linux-gnu"
