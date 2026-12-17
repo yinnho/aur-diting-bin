@@ -1,6 +1,6 @@
 # Maintainer: yinnho <https://github.com/yinnho>
 pkgname=diting-bin
-pkgver=0.16.0
+pkgver=0.16.1
 pkgrel=1
 pkgdesc="Self-hosted Firecrawl & Playwright alternative in one Rust + V8 binary (zero Chromium): HTTP API, CDP, Firecrawl v1/v2, 15-tool MCP stdio, native WebMCP, 21-engine meta-search"
 arch=('x86_64')
