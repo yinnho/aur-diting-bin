@@ -1,6 +1,6 @@
 pkgbase = diting-bin
 	pkgdesc = Self-hosted Firecrawl & Playwright alternative in one Rust + V8 binary (zero Chromium): HTTP API, CDP, Firecrawl v1/v2, 15-tool MCP stdio, native WebMCP, 21-engine meta-search
-	pkgver = 0.16.0
+	pkgver = 0.16.1
 	pkgrel = 1
 	url = https://diting.aginx.net/
 	arch = x86_64
@@ -10,7 +10,7 @@ pkgbase = diting-bin
 	depends = fontconfig
 	provides = diting
 	conflicts = diting
-	source = https://github.com/yinnho/diting/releases/download/v0.16.0/diting-0.16.0-x86_64-unknown-linux-gnu.tar.gz
+	source = https://github.com/yinnho/diting/releases/download/v0.16.1/diting-0.16.1-x86_64-unknown-linux-gnu.tar.gz
 	sha256sums = 0c76f93a2c247846e86310acc96f8df2572bef951f68b9e39fc46a248ff6e1700
 
 pkgname = diting-bin
