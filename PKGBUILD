@@ -1,6 +1,6 @@
 # Maintainer: yinnho <https://github.com/yinnho>
 pkgname=diting-bin
-pkgver=0.16.2
+pkgver=0.16.3
 pkgrel=1
 pkgdesc="Self-hosted Firecrawl & Playwright alternative in one Rust + V8 binary (zero Chromium): HTTP API, CDP, Firecrawl v1/v2, 15-tool MCP stdio, native WebMCP, 21-engine meta-search"
 arch=('x86_64')
@@ -10,7 +10,7 @@ depends=('glibc' 'gcc-libs' 'fontconfig')
 provides=('diting')
 conflicts=('diting')
 source=("https://github.com/yinnho/diting/releases/download/v${pkgver}/diting-${pkgver}-x86_64-unknown-linux-gnu.tar.gz")
-sha256sums=('e627e5cc39fc15b93b78cc992ec42b1ba7701b9c48bb94ef0ea4d838da80e397')
+sha256sums=('58e8a5e5226342a1436e3cbb7f1afa67ab194b42fce09064e81939873c3bdac0')
 
 package() {
   cd "${srcdir}/diting-${pkgver}-x86_64-unknown-linux-gnu"
